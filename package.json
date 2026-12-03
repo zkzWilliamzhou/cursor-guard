@@ -1,5 +1,5 @@
 {
-  "name": "cursor-guard",
+  "name": "@zkzwilliamzhou/cursor-guard",
   "version": "1.0.0",
   "description": "AI Code Change Safety Net - Professional workflow protection, rollback & audit system for Cursor AI Agent",
   "keywords": [
