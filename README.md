@@ -1,5 +1,7 @@
 # CursorGuard - AI Code Change Safety Net
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/cursor-guard` is released.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![MCP Compatible](https://img.shields.io/badge/MCP-Compatible-brightgreen.svg)](https://modelcontextprotocol.io/)
 
@@ -16,7 +18,7 @@ Professional workflow protection, rollback & audit system for Cursor AI Agent. S
 ## 📦 Installation
 
 ```bash
-npm install -g cursor-guard
+npm install -g github:zkzWilliamzhou/cursor-guard
 # Or use npx
 npx cursor-guard
 ```
